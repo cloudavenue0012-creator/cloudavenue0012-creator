@@ -19,7 +19,7 @@
 | **정산·대사 자동 검증** — 채널 정산, 장부/재계산/정산 3-way 대사 | 틀린 건만 골라내는 재계산 엔진 + 탐지율 리포트 | **[운영]** 다채널 매출 정산 대사 · **[합성]** 이상탐지 F1 0.956 · 오류 위치 판별 97.2% · [Settlement Reconciliation Engine](https://github.com/cloudavenue0012-creator/settlement-reconciliation-engine) |
 | **손익 분석·추정 자동화** — 영업이익 증감 분해, 월별 추정 | 잔차 0 브리지 · 매달 채점되는 추정 엔진 | **[운영]** 월 손익·매출 추정 · **[합성]** [Operating-Income Bridge](https://github.com/cloudavenue0012-creator/operating-income-bridge) · [Forecast Tournament](https://github.com/cloudavenue0012-creator/forecast-tournament) |
 | **«효과 있었나» 판정** — 프로모션·운영 조치의 실제 효과 | 우연·계절성·시간 흐름을 효과로 착각하지 않게 거르는 인과 판정 게이트 | **[합성]** 효과 없는데 «있음»으로 판정하는 비율 56.3% → 0.4% · [Decision Impact Eval](https://github.com/cloudavenue0012-creator/decision-impact-eval) |
-| **AI 에이전트·LLM 업무 도입** — 멀티 에이전트 운영, 결과 평가, 데이터 경계 | 작성자 ≠ 검토자 구조 · 블라인드 비교 평가 · 데이터 경계 | **[운영]** 에이전트 세션 다수 분업 · 동료 대상 사내 AI 세션 4회 · **[합성]** [Verification-Gated Agents](https://github.com/cloudavenue0012-creator/verification-gated-agents) |
+| **AI 에이전트·LLM 업무 도입** — 멀티 에이전트 운영, 결과 평가, 데이터 경계 | 작성자 ≠ 검토자 구조 · 블라인드 비교 평가 · 데이터 경계 | **[운영]** 에이전트 세션 다수 분업 · 동료 대상 사내 AI 세션 진행 중 · **[합성]** [Verification-Gated Agents](https://github.com/cloudavenue0012-creator/verification-gated-agents) |
 | **API 없는 시스템 연결** — ERP·포털·메일·엑셀 | 화면 자동화 · 문서 판독 · 엑셀 수식 산출물 | **[운영]** 업무 시스템 화면 지도 4종 · **[합성]** [Utility-Bill Extraction Eval](https://github.com/cloudavenue0012-creator/utility-bill-extraction-eval) |
 
 > **원칙 —** AI 산출물도 검증 없이는 쓰지 않습니다. 신뢰는 "틀리지 않는다"가 아니라 <b>"틀리면 걸러진다"</b>에서 나옵니다.
