@@ -3,7 +3,7 @@
 **재무를 아는 사람이 AI 자동화를 만들고, 매일 돌리고, 숫자로 검증합니다.**
 <br><sub>Finance professional (8 yrs) who builds, runs and verifies AI automation for live finance operations — FP&A, reconciliation, close, reporting. Measured, not claimed.</sub>
 
-재무 8년차 · 사내 Finance팀 AI 챔피언 · 📫 **cloudavenue0012@gmail.com** — 프로젝트·협업·채용 제안 환영합니다
+재무 8년차 · 사내 Finance팀 AI 챔피언 · 📫 **cloudavenue0012@gmail.com** — 프로젝트·협업 제안 환영합니다
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Prefect](https://img.shields.io/badge/Prefect-070E10?style=flat-square&logo=prefect&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Outlook COM](https://img.shields.io/badge/Outlook_COM-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)
 
@@ -100,7 +100,7 @@ flowchart LR
 
 ---
 
-### For global hiring managers — TL;DR
+### English summary — TL;DR
 
 - **Runs ~50 unattended finance workflows daily** (ingestion → reconciliation → dashboards → report drafts), migrating to an orchestrator (Prefect) with retries, run history and owner tags.
 - **Artifact-based verification, not exit codes.** Row counts, freshness, reconciliations and invariants gate every run; failures self-heal, and only true exceptions reach a **human-in-the-loop exception queue** (mobile, one screen).
