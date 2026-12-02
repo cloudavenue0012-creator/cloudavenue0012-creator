@@ -17,7 +17,7 @@
 | **정산·대사 자동 검증** — 채널 정산, 장부/재계산/정산 3-way 대사 | 틀린 건만 골라내는 재계산 엔진 + 탐지율 리포트 | 이상탐지 F1 **0.956** · 오류 위치 판별 **97.2%** · [Settlement Reconciliation Engine](https://github.com/cloudavenue0012-creator/settlement-reconciliation-engine) |
 | **손익 분석·추정 자동화** — 영업이익 증감 분해, 월별 추정 | 잔차 0 브리지 · 매달 채점되는 추정 엔진 | [Operating-Income Bridge](https://github.com/cloudavenue0012-creator/operating-income-bridge) · [Forecast Tournament](https://github.com/cloudavenue0012-creator/forecast-tournament) |
 | **«효과 있었나» 판정** — 프로모션·운영 조치의 실제 효과 | 거짓 효과를 걸러 내는 인과 판정 게이트 | 거짓 효과 주장률 **56.3% → 0.4%** · [Decision Impact Eval](https://github.com/cloudavenue0012-creator/decision-impact-eval) |
-| **AI 에이전트·LLM 업무 도입** — 멀티 에이전트 운영, 결과 평가, 데이터 경계 | 작성자 ≠ 검토자 구조 · 블라인드 비교 평가 · 민감 데이터 로컬 LLM | 에이전트 세션 **12개** 분업 운영 · [Verification-Gated Agents](https://github.com/cloudavenue0012-creator/verification-gated-agents) |
+| **AI 에이전트·LLM 업무 도입** — 멀티 에이전트 운영, 결과 평가, 데이터 경계 | 작성자 ≠ 검토자 구조 · 블라인드 비교 평가 · 민감 데이터 로컬 LLM | 에이전트 세션 **다수** 분업 운영 · [Verification-Gated Agents](https://github.com/cloudavenue0012-creator/verification-gated-agents) |
 | **API 없는 시스템 연결** — ERP·포털·메일·엑셀 | 화면 자동화 · 문서 판독 · 엑셀 수식 산출물 | 업무 시스템 화면 지도 **4종** · [Utility-Bill Extraction Eval](https://github.com/cloudavenue0012-creator/utility-bill-extraction-eval) |
 
 > **원칙 —** AI 산출물도 검증 없이는 쓰지 않습니다. 신뢰는 "틀리지 않는다"가 아니라 <b>"틀리면 걸러진다"</b>에서 나옵니다.
@@ -48,7 +48,7 @@
 | **엑셀·오피스 자동화** | openpyxl(수식 기반·SSOT) · Excel/Outlook COM(win32com) · Outlook 메일 자동화 · Gmail API · Google Drive/Sheets API |
 | **작업 운영·안정성** | Prefect(오케스트레이션) · Windows Task Scheduler · 자가 복구 감독 · 산출물 검증 게이트 · 관측(observability) · 매일 설정 백업 |
 | **테스트·CI** | pytest · GitHub Actions · eval harness · 합성 데이터 벤치마크 |
-| **AI·LLM** | Claude Code(멀티 에이전트 12세션) · Claude API · MCP(Model Context Protocol) · Gemini · OpenAI Codex · Ollama(로컬 LLM) · LLM 평가(블라인드 짝 비교·순서 교차) · 프롬프트 설계 · 데이터 누출 차단 |
+| **AI·LLM** | Claude Code(멀티 에이전트 다수 세션) · Claude API · MCP(Model Context Protocol) · Gemini · OpenAI Codex · Ollama(로컬 LLM) · LLM 평가(블라인드 짝 비교·순서 교차) · 프롬프트 설계 · 데이터 누출 차단 |
 | **ML·비전** | PyTorch · CUDA · Hugging Face Transformers · PEFT(LoRA/QLoRA) · bitsandbytes(4-bit) · Vision-Language Model · Multiple Instance Learning · 문서 추출(OCR·VLM) |
 | **RPA·화면 자동화** | Playwright · Chrome DevTools Protocol(CDP) · pywinauto(UI Automation) · Windows OCR · 웹 스크래핑 |
 | **웹·배포** | Cloudflare Pages · Workers · D1 · Access · Streamlit · aiohttp · 대시보드 |
@@ -84,7 +84,7 @@ flowchart LR
   end
   G -- 통과 --> R[대시보드 · 보고 초안]
   H -- 못 고침 --> P[승인함 한 곳<br/>결정 대기 자동 수집<br/>사람은 버튼으로 결정]
-  A[AI 에이전트 세션 12개<br/>도메인별 분업 · 단일 커미터] -. 만들고 고침 .-> B
+  A[AI 에이전트 세션 다수<br/>도메인별 분업 · 단일 커미터] -. 만들고 고침 .-> B
   V[검증 담당<br/>만든 쪽이 스스로 완료 판정하지 않음] -. 채점 .-> G
   R --> U[사람이 최종 발송]
 ```
