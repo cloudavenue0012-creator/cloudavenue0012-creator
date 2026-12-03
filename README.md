@@ -1,6 +1,6 @@
 # Ethan Yoon · Finance × AI (AX)
 
-**재무 8년차 실무(FP&A·월 마감·매출 대사·보고)와 데이터·AI 자동화 구현을 함께 다룹니다.** 마감·정산·손익 추정 자동화, 재무형 AI 내부통제, 실무자가 바로 검증할 수 있는 산출물(수식 엑셀·런북) 설계에 집중합니다.
+**재무 8년차 실무(FP&A·월 마감·매출 대사·보고)와 데이터·AI 자동화를 함께 다룹니다.** 아래 실무 자동화는 문제 정의부터 기획·설계·구축·운영까지 직접 맡았습니다. 마감·정산·손익 추정 자동화, 재무형 AI 내부통제, 실무자가 바로 검증할 수 있는 산출물(수식 엑셀·런북)에 집중합니다.
 <br><sub>Finance practitioner (8th year in FP&A, close, reconciliation, reporting) building verifiable finance automation and AI control patterns — with reproducible evals and finance-style controls. · [English overview ↓](#overview-en)</sub>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Prefect](https://img.shields.io/badge/Prefect-070E10?style=flat-square&logo=prefect&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
@@ -9,15 +9,15 @@
 
 ### 집중하는 문제
 
-> 실무 적용 열에는 회사명·데이터·코드·시스템 구성·수치를 싣지 않습니다. 공개 저장소는 회사 코드·데이터 없이 100% 합성 데이터로 새로 작성한 참조 구현입니다(실운영 성능이 아님).
+> 실무 적용 열에는 회사명·데이터·코드·시스템 구성과 매출·금액 같은 재무 수치를 싣지 않고, 작업 시간 변화만 적습니다. 공개 저장소는 회사 코드·데이터 없이 100% 합성 데이터로 새로 작성한 참조 구현입니다(실운영 성능이 아님).
 
 > **핵심 참조 구현 3개:** 정산 3-way 대사 — 예외 건 선별([Settlement Reconciliation Engine](https://github.com/cloudavenue0012-creator/settlement-reconciliation-engine)) · 영업이익 6요인 분해 — 잔차 0 검증([Operating-Income Bridge](https://github.com/cloudavenue0012-creator/operating-income-bridge)) · 월별 추정 검증 — 미마감 착시 차단([Forecast Tournament](https://github.com/cloudavenue0012-creator/forecast-tournament))
 
-| 문제 | 접근 | 실무 적용 |
+| 문제 | 접근 | 실무 적용 · 성과 |
 |---|---|---|
-| **마감·보고 반복 업무 자동화** | 적재 → 대사 → 보고 초안까지 매일 도는 배치, 실패는 자가 복구, 예외만 사람에게 | 일일 마감·보고 반복 배치 자동화 |
-| **매출·정산 3-way 대사** | 장부·재계산·정산을 독립 재계산으로 대조해 틀린 건을 골라냄 | 다채널 매출 정산 대사 |
-| **손익 분해·추정·효과 검증** | 영업이익 증감 요인 분해, 매달 채점되는 추정, 운영 조치의 실제 효과 판정 | 월 손익·매출 추정 |
+| **마감·보고 반복 업무 자동화** | 적재 → 대사 → 보고 초안까지 매일 도는 배치, 실패는 자가 복구, 예외만 사람에게 | 일일 마감·보고 반복 배치 자동화 · 마감 반영 전 검증 게이트 · 청구서 판독 배치 1회 처리 시간 30% 단축(25분 → 17.5분) |
+| **매출·정산 3-way 대사** | 장부·재계산·정산을 독립 재계산으로 대조해 틀린 건을 골라냄 | 다채널 매출 정산 대사 · 검증 리드타임 하루 약 2시간 → 분 단위 |
+| **손익 분해·추정·효과 검증** | 영업이익 증감 요인 분해, 매달 채점되는 추정, 운영 조치의 실제 효과 판정 | 월 손익 대시보드·매출 추정 자동화 |
 | **AI 도입의 통제·팀 확산** | 작성자 ≠ 검토자 구조, 실무 담당자가 교차 검증할 수 있는 산출물, 데이터 경계 | AI 에이전트 분업 운영 · 런북 문서화 · 동료 대상 사내 AI 세션 진행 중 |
 
 > **원칙 —** AI 산출물도 검증 없이는 쓰지 않습니다. 목표는 "틀리지 않는다"가 아니라 <b>"틀리면 걸러지는 구조"</b>입니다.
@@ -100,7 +100,7 @@ flowchart LR
 
 ### Overview (EN)
 
-- **Focus:** FP&A, month-end close, 3-way reconciliation and reporting — automated with artifact-gated verification and finance-style controls (maker ≠ checker, audit trail, change control).
+- **Focus (designed, built and run end-to-end):** FP&A, month-end close, 3-way reconciliation and reporting — automated with artifact-gated verification and finance-style controls (maker ≠ checker, audit trail, change control). Settlement verification lead time: ~2 hours/day → minutes.
 - **Design rule:** success is judged by the output, not the exit code; only true exceptions reach a human, and the builder never certifies its own work. Sensitive data stays internal under the organization's security policy.
 - **Reference repos:** 7 public sandboxes on 100% synthetic data, each with eval + CI — start with [Settlement Reconciliation Engine](https://github.com/cloudavenue0012-creator/settlement-reconciliation-engine), [Operating-Income Bridge](https://github.com/cloudavenue0012-creator/operating-income-bridge) and [Forecast Tournament](https://github.com/cloudavenue0012-creator/forecast-tournament).
 
