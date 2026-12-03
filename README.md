@@ -3,7 +3,7 @@
 **재무 8년차 실무(FP&A·월 마감·매출 대사·보고)와 데이터·AI 자동화를 함께 다룹니다.** 아래 실무 자동화는 문제 정의부터 기획·설계·구축·운영까지 직접 맡았습니다. 마감·정산·손익 추정 자동화, 재무형 AI 내부통제, 실무자가 바로 검증할 수 있는 산출물(수식 엑셀·런북)에 집중합니다.
 <br><sub>Finance practitioner (8th year in FP&A, close, reconciliation, reporting) building verifiable finance automation and AI control patterns — with reproducible evals and finance-style controls. · [English overview ↓](#overview-en)</sub>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Prefect](https://img.shields.io/badge/Prefect-070E10?style=flat-square&logo=prefect&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Prefect](https://img.shields.io/badge/Prefect-070E10?style=flat-square&logo=prefect&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Outlook COM](https://img.shields.io/badge/Outlook_COM-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white) ![agy (Antigravity)](https://img.shields.io/badge/agy_(Antigravity)-4285F4?style=flat-square&logo=google&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 ---
 
@@ -92,9 +92,11 @@ flowchart LR
 
 | 분야 | 기술 |
 |---|---|
-| **데이터·자동화** | Python · SQL · DuckDB · pandas · Prefect · openpyxl(수식 기반 산출물) |
-| **검증·운영** | pytest · GitHub Actions · eval harness · 산출물 검증 게이트 |
-| **재무·AI** | FP&A · 손익 마감 · variance bridge · 3-way 대사 · LLM 결과 평가 · 에이전트 통제 |
+| **데이터·분석** | Python · SQL · DuckDB · pandas · NumPy · SciPy(통계 검정·추정) |
+| **자동화** | Prefect · Playwright · Outlook COM · openpyxl(수식 기반 산출물) |
+| **검증·운영** | pytest · GitHub Actions(CI) · eval harness · 산출물 검증 게이트 |
+| **재무** | FP&A · 손익 마감 · variance bridge · 3-way 대사 |
+| **AI** | Claude Code · Codex · agy(Antigravity) · Ollama(로컬 LLM) · LLM 결과 평가 · 에이전트 통제 |
 
 ---
 
